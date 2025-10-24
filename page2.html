@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ANIME MOVIE QUIZ</title>
+<div style="text-align:center;"><img src="download.png" height="30%" width="30%"></div>
+<div style="text-align:center;font-family:romennewtimes"><a style="font-size:20px;background-color:white;color:black;border:2px solid black" href="index.html">HOME</a></div>
+<style>
+  body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 0; }
+  .container { max-width: 900px; margin: auto; padding: 20px; background: #fff; border-radius: 10px; margin-top: 20px; }
+  h1, h2 { text-align: center; }
+  .movie { border: 1px solid #ddd; padding: 20px; border-radius: 10px; margin: 20px 0; background: #fafafa; }
+  .question { margin: 12px 0; }
+  input.answer { width: 100%; padding: 8px; margin-top: 5px; border-radius: 5px; border: 1px solid #ccc; }
+  button { background: #007bff; color: white; border: none; padding: 10px 15px; border-radius: 5px; margin-top: 10px; cursor: pointer; }
+  .feedback { margin-top: 5px; font-weight: bold; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>🎬 Anime Movie Quiz</h1>
+
+  <!-- 1️⃣ Your Name -->
+  <div class="movie">
+    <h2>Your Name / 君の名は</h2>
+    <div class="question">QUESTION 1: Who are the two main characters?<br><input class="answer" data-answer="mitsuha,taki"></div>
+    <div class="question">QUESTION 2: Who directed it?<br><input class="answer" data-answer="makoto shinkai"></div>
+    <div class="question">QUESTION 3: Which studio made it?<br><input class="answer" data-answer="comix wave films"></div>
+    <div class="question">QUESTION 4: What year was it released?<br><input class="answer" data-answer="2016"></div>
+    <div class="question">QUESTION 5: Which band composed the soundtrack?<br><input class="answer" data-answer="radwimps"></div>
+    <div class="question">QUESTION 6: What is Mitsuha’s hometown?<br><input class="answer" data-answer="itomori"></div>
+    <div class="question">QUESTION 7: What unusual event connects them?<br><input class="answer" data-answer="body swap,comet"></div>
+    <div class="question">QUESTION 8: What genre is it?<br><input class="answer" data-answer="romance,fantasy"></div>
+    <div class="question">QUESTION 9: What disaster occurs?<br><input class="answer" data-answer="meteor strike,comet"></div>
+    <div class="question">QUESTION 10: What message does the movie convey?<br><input class="answer" data-answer="connection,fate,memories"></div>
+    <button class="check">Check Answers</button>
+  </div>
+ 
+
+  <!-- 2️⃣ I Want to Eat Your Pancreas -->
+  <div class="movie">
+    <h2>I Want to Eat Your Pancreas / 君の膵臓をたべたい</h2>
+    <div class="question">QUESTION 1: Who finds Sakura’s diary?<br><input class="answer" data-answer="male protagonist"></div>
+    <div class="question">QUESTION 2: What illness does Sakura have?<br><input class="answer" data-answer="pancreatic illness"></div>
+    <div class="question">QUESTION 3: Who wrote the original novel?<br><input class="answer" data-answer="yoru sumino"></div>
+    <div class="question">QUESTION 4: What is the main theme?<br><input class="answer" data-answer="friendship,life,death"></div>
+    <div class="question">QUESTION 5: What year was it released?<br><input class="answer" data-answer="2018"></div>
+    <div class="question">QUESTION 6: What genre is it?<br><input class="answer" data-answer="drama,romance"></div>
+    <div class="question">QUESTION 7: Which studio made it?<br><input class="answer" data-answer="studio voln"></div>
+    <div class="question">QUESTION 8: What lesson does the boy learn?<br><input class="answer" data-answer="value of life,empathy"></div>
+    <div class="question">QUESTION 9: Who is Sakura’s best friend?<br><input class="answer" data-answer="kyoko"></div>
+    <div class="question">QUESTION 10: What is the tone of the movie?<br><input class="answer" data-answer="emotional,heartfelt"></div>
+    <button class="check">Check Answers</button>
+  </div>
+  
+  <!-- 3️⃣ Weathering With You -->
+  <div class="movie">
+    <h2>Weathering With You / 天気の子</h2>
+    <div class="question">QUESTION 1: Who is the main boy?<br><input class="answer" data-answer="hodaka morishima"></div>
+    <div class="question">QUESTION 2: Who is the sunshine girl?<br><input class="answer" data-answer="hina amano"></div>
+    <div class="question">QUESTION 3: Who directed it?<br><input class="answer" data-answer="makoto shinkai"></div>
+    <div class="question">QUESTION 4: What year was it released?<br><input class="answer" data-answer="2019"></div>
+    <div class="question">QUESTION 5: What power does Hina have?<br><input class="answer" data-answer="control weather,clear skies"></div>
+    <div class="question">QUESTION 6: What city is the movie set in?<br><input class="answer" data-answer="tokyo"></div>
+    <div class="question">QUESTION 7: What band did the music?<br><input class="answer" data-answer="radwimps"></div>
+    <div class="question">QUESTION 8: What theme does it explore?<br><input class="answer" data-answer="sacrifice,love,climate"></div>
+    <div class="question">QUESTION 9: What does Hina become at the end?<br><input class="answer" data-answer="weather maiden"></div>
+    <div class="question">QUESTION 10: What studio made it?<br><input class="answer" data-answer="comix wave films"></div>
+    <button class="check">Check Answers</button>
+  </div>
+  
+  <!-- 4️⃣ Suzume -->
+  <div class="movie">
+    <h2>Suzume / すずめの戸締まり</h2>
+    <div class="question">QUESTION 1: Who is the main character?<br><input class="answer" data-answer="suzume iwato"></div>
+    <div class="question">QUESTION 2: What does she find?<br><input class="answer" data-answer="mysterious door"></div>
+    <div class="question">QUESTION 3: Who is Souta?<br><input class="answer" data-answer="closer,chair,traveler"></div>
+    <div class="question">QUESTION 4: What do the doors release?<br><input class="answer" data-answer="worms,disasters"></div>
+    <div class="question">QUESTION 5: Who directed it?<br><input class="answer" data-answer="makoto shinkai"></div>
+    <div class="question">QUESTION 6: What year released?<br><input class="answer" data-answer="2022"></div>
+    <div class="question">QUESTION 7: What is the theme?<br><input class="answer" data-answer="grief,healing"></div>
+    <div class="question">QUESTION 8: What object is alive?<br><input class="answer" data-answer="chair"></div>
+    <div class="question">QUESTION 9: What studio made it?<br><input class="answer" data-answer="comix wave films"></div>
+    <div class="question">QUESTION 10: What natural disasters are shown?<br><input class="answer" data-answer="earthquake,tsunami"></div>
+    <button class="check">Check Answers</button>
+  </div>
+  
+  <!-- 5️⃣ A Silent Voice -->
+  <div class="movie">
+    <h2>A Silent Voice / 聲の形</h2>
+    <div class="question">QUESTION 1: Who is the male lead?<br><input class="answer" data-answer="shoya ishida"></div>
+    <div class="question">QUESTION 2: Who is the deaf girl?<br><input class="answer" data-answer="shoko nishimiya"></div>
+    <div class="question">QUESTION 3: What theme does it focus on?<br><input class="answer" data-answer="bullying,redemption,forgiveness"></div>
+    <div class="question">QUESTION 4: Who directed it?<br><input class="answer" data-answer="naoko yamada"></div>
+    <div class="question">QUESTION 5: What year released?<br><input class="answer" data-answer="2016"></div>
+    <div class="question">QUESTION 6: What studio made it?<br><input class="answer" data-answer="kyoto animation"></div>
+    <div class="question">QUESTION 7: Who wrote the manga?<br><input class="answer" data-answer="yoshitoki oima"></div>
+    <div class="question">QUESTION 8: What does Shoya seek?<br><input class="answer" data-answer="forgiveness"></div>
+    <div class="question">QUESTION 9: Who helps Shoya reconnect?<br><input class="answer" data-answer="nagatsuka"></div>
+    <div class="question">QUESTION 10: What is the main message?<br><input class="answer" data-answer="empathy,communication"></div>
+    <button class="check">Check Answers</button>
+  </div>
+  <!-- ===================== Suzume Quiz ===================== -->
+<div class="item">
+<h2>Suzume (すずめの戸締まり)</h2>
+
+<!-- Questions -->
+<p>QUESTION 1: Who is the main female character?</p>
+<input class="answer" data-answer="Suzume Iwato" placeholder="Answer here">
+
+<p>QUESTION 2: What is Suzume helping to close?</p>
+<input class="answer" data-answer="doors,portals" placeholder="Answer here">
+
+<p>QUESTION 3: What disastrous forces are released by the doors?</p>
+<input class="answer" data-answer="worms" placeholder="Answer here">
+
+<p>QUESTION 4: Who accompanies Suzume on her journey?</p>
+<input class="answer" data-answer="Souta" placeholder="Answer here">
+
+<p>QUESTION 5: Who composed the music?</p>
+<input class="answer" data-answer="RADWIMPS,Kazuma Jinnouchi" placeholder="Answer here">
+
+<p>QUESTION 6: What year was it released in Japan?</p>
+<input class="answer" data-answer="2022" placeholder="Answer here">
+
+<p>QUESTION 7: What is a key theme of the movie?</p>
+<input class="answer" data-answer="coping with loss,healing" placeholder="Answer here">
+
+<p>QUESTION 8: What inspired the “chair” in the film?</p>
+<input class="answer" data-answer="daughter's childhood chair" placeholder="Answer here">
+
+<p>QUESTION 9: Which studio produced Suzume?</p>
+<input class="answer" data-answer="CoMix Wave Films" placeholder="Answer here">
+
+<p>QUESTION 10: How long is the runtime?</p>
+<input class="answer" data-answer="122 minutes" placeholder="Answer here">
+
+<button class="check">Check Answers</button>
+<hr>
+</div>
+
+<!-- ===================== A Silent Voice Quiz ===================== -->
+<div class="item">
+<h2>A Silent Voice (Koe no Katachi)</h2>
+
+<p>QUESTION 1: Who is the male protagonist?</p>
+<input class="answer" data-answer="Shoya Ishida" placeholder="Answer here">
+
+<p>QUESTION 2: Who is the deaf female character?</p>
+<input class="answer" data-answer="Shoko Nishimiya" placeholder="Answer here">
+
+<p>QUESTION 3: Which studio produced this film?</p>
+<input class="answer" data-answer="Kyoto Animation,KyoAni" placeholder="Answer here">
+
+<p>QUESTION 4: What is the main theme of the movie?</p>
+<input class="answer" data-answer="redemption,forgiveness,bullying" placeholder="Answer here">
+
+<p>QUESTION 5: Who composed the music?</p>
+<input class="answer" data-answer="Kensuke Ushio" placeholder="Answer here">
+
+<p>QUESTION 6: When was it released in Japan?</p>
+<input class="answer" data-answer="2016" placeholder="Answer here">
+
+<p>QUESTION 7: What is the runtime?</p>
+<input class="answer" data-answer="130 minutes" placeholder="Answer here">
+
+<p>QUESTION 8: Who is Shoko’s younger sister?</p>
+<input class="answer" data-answer="Yuzuru Nishimiya" placeholder="Answer here">
+
+<p>QUESTION 9: Which manga inspired the film?</p>
+<input class="answer" data-answer="Yoshitoki Ōima" placeholder="Answer here">
+
+<p>QUESTION 10: What does the movie emphasize symbolically?</p>
+<input class="answer" data-answer="communication,empathy,silence" placeholder="Answer here">
+
+<button class="check">Check Answers</button>
+<hr>
+</div>
+
+<!-- ===================== Beyond the Boundary Quiz ===================== -->
+<div class="item">
+<h2>Beyond the Boundary (Kyōkai no Kanata)</h2>
+
+<p>QUESTION 1: Who is the male lead?</p>
+<input class="answer" data-answer="Akihito Kanbara" placeholder="Answer here">
+
+<p>QUESTION 2: Who is the female lead?</p>
+<input class="answer" data-answer="Mirai Kuriyama" placeholder="Answer here">
+
+<p>QUESTION 3: What is Akihito’s special trait?</p>
+<input class="answer" data-answer="half-youmu" placeholder="Answer here">
+
+<p>QUESTION 4: Who are Mirai’s supporting Spirit World Warrior siblings?</p>
+<input class="answer" data-answer="Mitsuki Nase,Hiroomi Nase" placeholder="Answer here">
+
+<p>QUESTION 5: Which studio produced the movies?</p>
+<input class="answer" data-answer="Kyoto Animation,KyoAni" placeholder="Answer here">
+
+<p>QUESTION 6: When was the TV series released?</p>
+<input class="answer" data-answer="2013" placeholder="Answer here">
+
+<p>QUESTION 7: Name one movie sequel?</p>
+<input class="answer" data-answer="I'll Be Here: Past,I'll Be Here: Future" placeholder="Answer here">
+
+<p>QUESTION 8: What kind of powers does Mirai have?</p>
+<input class="answer" data-answer="blood manipulation,blood sword" placeholder="Answer here">
+
+<p>QUESTION 9: Main themes of the story?</p>
+<input class="answer" data-answer="loneliness,guilt,redemption,love,sacrifice" placeholder="Answer here">
+
+<p>QUESTION 10: Name one composer?</p>
+<input class="answer" data-answer="Hikaru Nanase" placeholder="Answer here">
+
+<button class="check">Check Answers</button>
+<hr>
+</div>
+
+<!-- ===================== Fireworks Quiz ===================== -->
+<div class="item">
+<h2>Fireworks (Uchiage Hanabi)</h2>
+
+<p>QUESTION 1: Who are the two main classmates?</p>
+<input class="answer" data-answer="Norimichi Shimada,Yusuke" placeholder="Answer here">
+
+<p>QUESTION 2: Who is their crush?</p>
+<input class="answer" data-answer="Nazuna Oikawa" placeholder="Answer here">
+
+<p>QUESTION 3: What mysterious object rewinds time?</p>
+<input class="answer" data-answer="glass orb" placeholder="Answer here">
+
+<p>QUESTION 4: What is the main theme?</p>
+<input class="answer" data-answer="youth,regret,second chances,illusion of time" placeholder="Answer here">
+
+<p>QUESTION 5: Who directed the movie?</p>
+<input class="answer" data-answer="Akiyuki Shinbo,Nobuyuki Takeuchi" placeholder="Answer here">
+
+<p>QUESTION 6: Which studio produced it?</p>
+<input class="answer" data-answer="Shaft" placeholder="Answer here">
+
+<p>QUESTION 7: When was it released?</p>
+<input class="answer" data-answer="2017" placeholder="Answer here">
+
+<p>QUESTION 8: Runtime?</p>
+<input class="answer" data-answer="90 minutes" placeholder="Answer here">
+
+<p>QUESTION 9: What is the original live-action source year?</p>
+<input class="answer" data-answer="1993" placeholder="Answer here">
+
+<p>QUESTION 10: Main theme of animation style?</p>
+<input class="answer" data-answer="artistic angles,surreal animation" placeholder="Answer here">
+
+<button class="check">Check Answers</button>
+<hr>
+</div>
+
+<!-- ===================== 5 Centimeters per Second Quiz ===================== -->
+<div class="item">
+<h2>5 Centimeters per Second</h2>
+
+<p>QUESTION 1: Who is the male protagonist?</p>
+<input class="answer" data-answer="Takaki Tōno" placeholder="Answer here">
+
+<p>QUESTION 2: Who is his childhood friend?</p>
+<input class="answer" data-answer="Akari Shinohara" placeholder="Answer here">
+
+<p>QUESTION 3: Name a classmate who likes him secretly?</p>
+<input class="answer" data-answer="Kanae Sumida" placeholder="Answer here">
+
+<p>QUESTION 4: Director of the movie?</p>
+<input class="answer" data-answer="Makoto Shinkai" placeholder="Answer here">
+
+<p>QUESTION 5: Release year?</p>
+<input class="answer" data-answer="2007" placeholder="Answer here">
+
+<p>QUESTION 6: Runtime?</p>
+<input class="answer" data-answer="63 minutes" placeholder="Answer here">
+
+<p>QUESTION 7: How many segments are in the film?</p>
+<input class="answer" data-answer="3" placeholder="Answer here">
+
+<p>QUESTION 8: Name one segment?</p>
+<input class="answer" data-answer="Cherry Blossom,Cosmonaut,5 Centimeters per Second" placeholder="Answer here">
+
+<p>QUESTION 9: Composer of the soundtrack?</p>
+<input class="answer" data-answer="Tenmon" placeholder="Answer here">
+
+<p>QUESTION 10: Main themes?</p>
+<input class="answer" data-answer="long-distance relationships,unrequited love,nostalgia,melancholy" placeholder="Answer here">
+
+<button class="check">Check Answers</button>
+<hr>
+</div>
+
+
+</div>
+
+<!-- ===== WIN POPUP + CONFETTI SCRIPT (Corrected) ===== -->
+<style>
+/* Modal */
+.win-modal {
+  position: fixed;
+  left: 50%;
+  top: 30%;
+  transform: translate(-50%, -50%) scale(.9);
+  background: white;
+  padding: 22px 28px;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0,0,0,.25);
+  z-index: 2000;
+  text-align: center;
+  font-weight: 700;
+  font-size: 20px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s ease, transform .25s cubic-bezier(.2,.9,.3,1);
+}
+.win-modal.show {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translate(-50%, -50%) scale(1);
+}
+.win-modal .close {
+  display:block;
+  margin-top:10px;
+  background:#ff6b6b;
+  color:white;
+  padding:6px 10px;
+  border-radius:6px;
+  border:none;
+  cursor:pointer;
+  font-weight:600;
+}
+
+/* Confetti canvas */
+#confetti-canvas {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 1500;
+}
+
+/* small accessible label below the modal */
+.win-modal .sub { font-weight:400; font-size:14px; color:#444; margin-top:6px; }
+</style>
+
+<div id="confetti-canvas"></div>
+
+<!-- modal element -->
+<div id="winModal" class="win-modal" role="dialog" aria-modal="true" aria-hidden="true">
+  🎉 <span id="winText">You won! Perfect score!</span>
+  <div class="sub" id="winSub">Great job — you answered everything correctly.</div>
+  <button class="close" id="winClose">Close</button>
+</div>
+
+<script>
+/* ===== Checking + Win logic + Confetti ===== */
+const norm = s => (s||'').toString().trim().toLowerCase();
+
+function showWinModal(titleText, subtitleText) {
+  const modal = document.getElementById('winModal');
+  const winText = document.getElementById('winText');
+  const winSub = document.getElementById('winSub');
+  winText.textContent = titleText || '🎉 You won! Perfect score!';
+  winSub.textContent = subtitleText || 'Great job — you answered everything correctly.';
+  modal.classList.add('show');
+  modal.setAttribute('aria-hidden','false');
+  startConfetti();
+}
+
+document.getElementById('winClose').addEventListener('click', () => {
+  const modal = document.getElementById('winModal');
+  modal.classList.remove('show');
+  modal.setAttribute('aria-hidden','true');
+});
+
+// Main check logic
+document.querySelectorAll('.check').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    const section = btn.parentElement;
+    const inputs = section.querySelectorAll('.answer');
+    let allCorrect = true;
+
+    inputs.forEach(input=>{
+      let feedback = input.nextElementSibling;
+      if(!feedback || !feedback.classList.contains('feedback')) {
+        feedback = document.createElement('div');
+        feedback.className = 'feedback';
+        input.insertAdjacentElement('afterend', feedback);
+      }
+
+      const correctArr = (input.dataset.answer || '').split(',').map(a => a.trim().toLowerCase()).filter(Boolean);
+      const user = norm(input.value);
+
+      // ✅ FIXED: make sure empty answers are never correct
+      const matched = user.length > 0 && correctArr.some(c => c === user || (c && user.includes(c)) || (c && c.includes(user)));
+
+      if(matched){
+        feedback.textContent = "✔ Correct!";
+        feedback.style.color = "green";
+      } else {
+        feedback.textContent = `✖ Wrong! Answer: ${correctArr[0]||'(no answer set)'}`;
+        feedback.style.color = "red";
+        allCorrect = false;
+      }
+    });
+
+    let winMsg = section.querySelector('.win-message');
+    if(!winMsg){
+      winMsg = document.createElement('div');
+      winMsg.className = 'win-message';
+      winMsg.style.marginTop = '12px';
+      winMsg.style.fontWeight = '700';
+      section.appendChild(winMsg);
+    }
+
+    if(allCorrect){
+      winMsg.textContent = '🎉 You won! Perfect score!';
+      winMsg.style.color = 'green';
+      const titleEl = section.querySelector('h2');
+      const movieTitle = titleEl ? titleEl.textContent.trim() : null;
+      if(movieTitle) showWinModal(`🎉 You won on "${movieTitle}"!`, 'Perfect score — well done!');
+      else showWinModal();
+    } else {
+      winMsg.textContent = 'Keep trying! 💪';
+      winMsg.style.color = 'orange';
+    }
+  });
+});
+
+/* ===== Confetti animation ===== */
+function startConfetti() {
+  const container = document.getElementById('confetti-canvas');
+  container.innerHTML = '';
+  const canvas = document.createElement('canvas');
+  canvas.id = 'confettiCanvasInternal';
+  canvas.style.width = '100%';
+  canvas.style.height = '100%';
+  container.appendChild(canvas);
+  const ctx = canvas.getContext('2d');
+
+  function resize() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  const colors = ['#ff3b30','#ff9500','#ffcc00','#34c759','#5ac8fa','#007aff','#5856d6','#ff2d55'];
+  const pieces = [];
+  const count = Math.min(150, Math.round(window.innerWidth / 8));
+
+  for(let i=0;i<count;i++){
+    pieces.push({
+      x: Math.random()*canvas.width,
+      y: Math.random()*canvas.height - canvas.height,
+      w: 6 + Math.random()*10,
+      h: 2 + Math.random()*6,
+      vx: (Math.random()-0.5)*4,
+      vy: 2 + Math.random()*6,
+      rot: Math.random()*360,
+      vrot: (Math.random()-0.5)*10,
+      color: colors[Math.floor(Math.random()*colors.length)],
+      ttl: 3000 + Math.random()*2000
+    });
+  }
+
+  let start = performance.now();
+  let rafId;
+  function draw(now){
+    const elapsed = now - start;
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    for(let p of pieces){
+      p.x += p.vx;
+      p.y += p.vy;
+      p.vy += 0.05;
+      p.rot += p.vrot*0.05;
+      const life = Math.max(0, p.ttl - elapsed);
+      const alpha = Math.max(0, Math.min(1, life/3000));
+      ctx.save();
+      ctx.globalAlpha = alpha;
+      ctx.translate(p.x,p.y);
+      ctx.rotate(p.rot*Math.PI/180);
+      ctx.fillStyle = p.color;
+      ctx.fillRect(-p.w/2,-p.h/2,p.w,p.h);
+      ctx.restore();
+    }
+    if(elapsed<4000){
+      rafId=requestAnimationFrame(draw);
+    } else {
+      ctx.clearRect(0,0,canvas.width,canvas.height);
+      container.innerHTML='';
+      window.removeEventListener('resize',resize);
+      if(rafId) cancelAnimationFrame(rafId);
+    }
+  }
+  rafId=requestAnimationFrame(draw);
+}
+</script>
+
+
+</body>
+</html>
